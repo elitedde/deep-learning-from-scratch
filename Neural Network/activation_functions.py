@@ -1,5 +1,5 @@
 import numpy as np
-from configParser.globalWords import activationFunct
+from config_parser.globalWords import activationFunct
 from error_message import MyValidationError
 
 

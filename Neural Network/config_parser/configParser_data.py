@@ -1,9 +1,12 @@
+from pathlib import Path
+
 import yaml
 
 class Data:
 
     def extractData(self):
-        with open("configFiles/sample_data.yaml", 'r') as stream:
+        config_path = Path(__file__).resolve().parents[1] / "config_files" / "sample_data.yaml"
+        with config_path.open(encoding="utf-8") as stream:
             try:
                 p = yaml.safe_load(stream)
                 self.data_train_dim = p["data_train_dim"]

@@ -1,5 +1,5 @@
 import numpy as np
-from configParser.globalWords import activationFunct, regularization
+from config_parser.globalWords import activationFunct, regularization
 from layer import HiddenLayer, Softmax, Input
 from cost_functions import compute_cost, compute_cost_derivative, compute_regularization_der, compute_reg
 from data_function.data_generator import random_mini_batches

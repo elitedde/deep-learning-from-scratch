@@ -1,4 +1,4 @@
-from configParser.configParser_parameters import *
+from config_parser.configParser_parameters import *
 from neural_network import NN
 from data_function.data_generator import manage_dataset
 from plots import plot_loss_and_accuracy, plot_images

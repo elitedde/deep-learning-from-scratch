@@ -1,5 +1,5 @@
 import numpy as np
-from configParser.globalWords import lossFunct
+from config_parser.globalWords import lossFunct
 from error_message import MyValidationError
 
 def MSE(Y, AL):
