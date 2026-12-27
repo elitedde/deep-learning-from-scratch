@@ -1,10 +1,13 @@
+from pathlib import Path
+
 import yaml
-from configParser.globalWords import lossFunct, activationFunct, regularization
+from config_parser.globalWords import lossFunct, activationFunct, regularization
 
 class Parameters:
 
     def extractParameters(self):
-        with open("configFiles/5hiddenlayer.yaml", 'r') as stream:
+        config_path = Path(__file__).resolve().parents[1] / "config_files" / "5hiddenlayer.yaml"
+        with config_path.open(encoding="utf-8") as stream:
             try:
                 p = yaml.safe_load(stream)
                 self.input_size = p["input_size"]

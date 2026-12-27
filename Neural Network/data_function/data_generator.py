@@ -1,4 +1,4 @@
-from configParser.configParser_data import Data
+from config_parser.configParser_data import Data
 from data_function.points_generator import *
 
 
