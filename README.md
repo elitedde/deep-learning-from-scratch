@@ -1,8 +1,17 @@
-# Deep Leaning IT3030
-Individual projects
+# Deep learning from scratch
 
-This repository contains all the project from the course IT3030 - Deep Learning, Norges teknisk-naturvitenskapelige universitet - NTNU, spring 2022.
+I built a small feedforward network in Python to work through backpropagation one layer at a time.
 
-1. NeuralNetwork - Project 1: implementation of forward and backpropagation in neural networks from scratch.
-2. DeepGenerativeModels - Project 2: autoencoders and variational autoencoders to generate handwritten digits from MNIST
-3. Time series forecasting - Project 3: preprocessing and models for time series
+## Inside the network
+
+Start with [the training loop](Neural%20Network/neural_network.py) and [the layer implementation](Neural%20Network/layer.py). The [activation functions](Neural%20Network/activation_functions.py) and [losses](Neural%20Network/cost_functions.py) are separate, so you can follow how each contributes to the gradient.
+
+The [configuration files](Neural%20Network/config_files) include networks with zero, two and five hidden layers. The [data generator](Neural%20Network/data_function/data_generator.py) builds the examples used for training.
+
+## Generating digits
+
+In a separate experiment I used autoencoders and variational autoencoders on stacked MNIST digits. The [model](ProbabilisticAI/autoencoder.py) and [verification network](ProbabilisticAI/verification_net.py) handle generation and evaluation separately.
+
+## Time series
+
+The original forecasting notebooks are archived here. The [energy imbalance project](https://github.com/elitedde/energy-imbalance-forecasting) has the data, forecast plots and working notes.
